@@ -1,0 +1,20 @@
+POST http://localhost:3000/reportes
+content-type: application/json
+
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+###consulta de reportes
+
+GET http://localhost:3000/reportes
+content-type: application/json
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
